@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| L2P | no function code (learning algorithm); trained model: `perception.observed_attribute` | supervised (continual) on a frozen public ViT-B/16 | adapted, S budget | pass | 0.415 | 1 / 1 |
+| L2P | no function code (learning algorithm); trained model: `perception.observed_attribute` | supervised (continual) on a frozen public ViT-B/16 | adapted, S budget | pass | 0.415 | 5 / 5 |
 
 ## Method
 
@@ -27,6 +27,12 @@ Value: final average accuracy over the 6 tasks, all 36 classes compete (class-in
 | seed | run | value | reference | minimum | loss first 10 % -> last 10 % | S verdict |
 |---|---|---|---|---|---|---|
 | 777 | `cl_l2p_v2` | 0.415 | 0.182 | 0.192 | 0.996 -> 0.209 | pass |
+| 778 | `cl_l2p_v2_s778` | 0.520 | 0.161 | 0.171 | 1.006 -> 0.179 | pass |
+| 779 | `cl_l2p_v2_s779` | 0.461 | 0.161 | 0.171 | 1.155 -> 0.178 | pass |
+| 780 | `cl_l2p_v2_s780` | 0.360 | 0.156 | 0.166 | 1.100 -> 0.202 | pass |
+| 781 | `cl_l2p_v2_s781` | 0.557 | 0.165 | 0.175 | 1.140 -> 0.190 | pass |
+
+All 5 finished seeds: mean 0.463, range 0.360 - 0.557 (failed runs included).
 
 ![training loss](curve.png)
 

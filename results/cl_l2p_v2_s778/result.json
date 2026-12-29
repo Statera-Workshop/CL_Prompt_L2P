@@ -1,0 +1,52 @@
+{
+  "model": "cl_l2p_v2_s778",
+  "group": "CL",
+  "stage": "S-train",
+  "metric": "avg_acc_6tasks",
+  "value": 0.5202299306790034,
+  "baseline": 0.16124631902979067,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.1712
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-29 18:37:32",
+  "extra": {
+    "vit": "vit_base_patch16_224.augreg_in21k",
+    "timm": "1.0.32",
+    "ref_seq_linear": 0.16124631902979067,
+    "ref_seq_linear_masked": 0.34559441497549415,
+    "til": [
+      0.9775862097740173,
+      0.966183602809906,
+      0.9790576100349426,
+      0.8838383555412292,
+      0.9660743474960327,
+      0.9820554852485657
+    ],
+    "cil": [
+      0.48275861144065857,
+      0.45088568329811096,
+      0.41710296273231506,
+      0.436026930809021,
+      0.6478191018104553,
+      0.6867862939834595
+    ],
+    "prox": 0,
+    "scenario": "CIL",
+    "ref_sequential": 0.16124631902979067,
+    "epochs": 2,
+    "loss_curve": "mean over tasks, 100 positions",
+    "light_reimplementation": true,
+    "seed": 778,
+    "train_min": 2.5,
+    "peak_vram_gb": 2.1,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 1.006202405605854,
+  "last10_loss": 0.1791951349826676,
+  "steps": 100,
+  "gpu_h": 0.042,
+  "end": "2026-12-29 18:40:04"
+}
