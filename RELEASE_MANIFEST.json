@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "cl_l2p_v2_model.pth",
+      "run": "cl_l2p_v2",
+      "sha256": "4d9244fb21c011df38e33e37cdf5f58dbeeff9ed0ff5320193355e66922b2dfc",
+      "mb": 0.3
+    }
+  ]
+}
